@@ -14,7 +14,7 @@ fi
 
 repo="https://github.com/pzzaworks/$tool"
 sums=$(curl -fsSL "$repo/releases/download/v$version/SHA256SUMS")
-about=$(curl -fsSL "https://raw.githubusercontent.com/pzzaworks/$tool/v$version/crates/$tool/Cargo.toml" | sed -n 's/^description = "\(.*\)"$/\1/p' | sed 's/\.$//')
+about=$(curl -fsSL "https://raw.githubusercontent.com/pzzaworks/$tool/v$version/crates/$tool/Cargo.toml" | sed -n 's/^description = "\(.*\)"$/\1/p' | sed -e 's/\.$//' -e 's/[:,] .*//')
 class=$(printf '%s' "$tool" | awk '{ print toupper(substr($0, 1, 1)) substr($0, 2) }')
 build() {
   sum=$(printf '%s\n' "$sums" | awk -v file="$tool-$1.gz" '$2 == file { print $1 }')
@@ -32,7 +32,9 @@ class $class < Formula
   on_macos do
     depends_on arch: :arm64
 
-$(build aarch64-apple-darwin | sed 's/^  //')
+    on_arm do
+$(build aarch64-apple-darwin)
+    end
   end
 
   on_linux do
