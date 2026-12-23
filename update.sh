@@ -6,7 +6,7 @@ tool=$1 version=$2
 
 if [ "$tool" = pzzacode ]; then
   sum=$(gh api "repos/pzzaworks/pzza-code/releases/tags/v$version" --jq ".assets[] | select(.name == \"PzzaCode_${version}_aarch64.dmg\") | .digest" | sed 's/^sha256://')
-  [ -n "$sum" ] || { echo "no checksum for PzzaCode $version" >&2; exit 1; }
+  printf '%s\n' "$sum" | grep -qxE '[0-9a-f]{64}' || { echo "no checksum for PzzaCode $version" >&2; exit 1; }
   sed -e "s/^  version \".*\"/  version \"$version\"/" -e "s/^  sha256 \".*\"/  sha256 \"$sum\"/" Casks/pzzacode.rb > Casks/pzzacode.rb.new
   mv Casks/pzzacode.rb.new Casks/pzzacode.rb
   exit
