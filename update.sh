@@ -13,8 +13,10 @@ if [ "$tool" = pzzacode ]; then
 fi
 
 repo="https://github.com/pzzaworks/$tool"
-sums=$(curl -fsSL "$repo/releases/download/v$version/SHA256SUMS")
+# A file can take a moment to show up after its release.
+sums=$(curl -fsSL --retry 4 --retry-delay 5 --retry-all-errors "$repo/releases/download/v$version/SHA256SUMS")
 about=$(curl -fsSL "https://raw.githubusercontent.com/pzzaworks/$tool/v$version/crates/$tool/Cargo.toml" | sed -n 's/^description = "\(.*\)"$/\1/p' | sed -e 's/\.$//' -e 's/[:,] .*//')
+[ -n "$about" ] || { echo "no description for $tool $version" >&2; exit 1; }
 class=$(printf '%s' "$tool" | awk '{ print toupper(substr($0, 1, 1)) substr($0, 2) }')
 build() {
   sum=$(printf '%s\n' "$sums" | awk -v file="$tool-$1.gz" '$2 == file { print $1 }')
