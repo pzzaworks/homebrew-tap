@@ -1,7 +1,6 @@
 class Byheart < Formula
   desc "Tells code an agent looked up from code it wrote from memory"
   homepage "https://byheart.pzza.works"
-  version "0.4.0"
   license "MIT"
 
   on_macos do

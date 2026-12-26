@@ -7,6 +7,8 @@ brew install pzzaworks/tap/byheart
 brew install pzzaworks/tap/unsaid
 ```
 
+Homebrew may ask once whether to trust a package from here, since it comes from us and not from Homebrew itself. It then stays trusted, and `brew upgrade` keeps it up to date.
+
 | Package | What it does |
 | --- | --- |
 | [pzzacode](https://github.com/pzzaworks/pzza-code) | Runs coding agents side by side in one grid of terminals (macOS app) |

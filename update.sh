@@ -28,7 +28,6 @@ build() {
 class $class < Formula
   desc "$about"
   homepage "https://$tool.pzza.works"
-  version "$version"
   license "MIT"
 
   on_macos do

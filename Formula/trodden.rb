@@ -1,7 +1,6 @@
 class Trodden < Formula
   desc "Finds the files coding agents wrongly expect in a codebase"
   homepage "https://trodden.pzza.works"
-  version "0.4.0"
   license "MIT"
 
   on_macos do

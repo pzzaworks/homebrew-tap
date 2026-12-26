@@ -1,7 +1,6 @@
 class Unsaid < Formula
   desc "Shows what a coding agent decided for you"
   homepage "https://unsaid.pzza.works"
-  version "0.4.0"
   license "MIT"
 
   on_macos do
