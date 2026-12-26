@@ -1,26 +1,26 @@
 class Unsaid < Formula
   desc "Shows what a coding agent decided for you"
   homepage "https://unsaid.pzza.works"
-  version "0.3.1"
+  version "0.4.0"
   license "MIT"
 
   on_macos do
     depends_on arch: :arm64
 
     on_arm do
-      url "https://github.com/pzzaworks/unsaid/releases/download/v0.3.1/unsaid-aarch64-apple-darwin.gz"
-      sha256 "ed3a9b68233663a334f1cdc60bfacbf38bb8d97427829be9bcce627e986d2e64"
+      url "https://github.com/pzzaworks/unsaid/releases/download/v0.4.0/unsaid-aarch64-apple-darwin.gz"
+      sha256 "2746cb62bc174900a33e5dc1c74675aeed6275419ff7b9f0f8b280b6786261d7"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/pzzaworks/unsaid/releases/download/v0.3.1/unsaid-aarch64-unknown-linux-gnu.gz"
-      sha256 "6ca036cb3af76c9f1075bb3ad34916f6785cc38a2b7ef9e1610c697233b75547"
+      url "https://github.com/pzzaworks/unsaid/releases/download/v0.4.0/unsaid-aarch64-unknown-linux-gnu.gz"
+      sha256 "7179c38f051673895845a204d2ea3bddd72aa3f1129b3c5ec36b66d716b48bfb"
     end
     on_intel do
-      url "https://github.com/pzzaworks/unsaid/releases/download/v0.3.1/unsaid-x86_64-unknown-linux-gnu.gz"
-      sha256 "c5b7aaab2c786ebbbf3c98ed7fca083ec4dd34c7312b2f2d98d0e7042dc02c17"
+      url "https://github.com/pzzaworks/unsaid/releases/download/v0.4.0/unsaid-x86_64-unknown-linux-gnu.gz"
+      sha256 "81479d34b8a3d126eabfb7a27e0a1fed34af551225d7d945e11eb597c27501be"
     end
   end
 
