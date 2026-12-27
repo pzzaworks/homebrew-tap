@@ -7,19 +7,19 @@ class Unsaid < Formula
     depends_on arch: :arm64
 
     on_arm do
-      url "https://github.com/pzzaworks/unsaid/releases/download/v0.5.5/unsaid-aarch64-apple-darwin.gz"
-      sha256 "500d18f9778e278e259a51c1ed41a5410731e9fc2ec834a0d2a7464ab4fd88c4"
+      url "https://github.com/pzzaworks/unsaid/releases/download/v0.5.6/unsaid-aarch64-apple-darwin.gz"
+      sha256 "fe267ee234804f22b10223c0ef69381818cae4ff83da82d47a024990ed4b4a05"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/pzzaworks/unsaid/releases/download/v0.5.5/unsaid-aarch64-unknown-linux-gnu.gz"
-      sha256 "e0f0365a93c7b6a2cc2a31ed4c7bece65134296c95d3ac0032c5eec1e5ebcfc5"
+      url "https://github.com/pzzaworks/unsaid/releases/download/v0.5.6/unsaid-aarch64-unknown-linux-gnu.gz"
+      sha256 "97c1492c08e84885f0f5d7bc20c4cf2e5944b5ce409a9bb0fd50776c916f00ff"
     end
     on_intel do
-      url "https://github.com/pzzaworks/unsaid/releases/download/v0.5.5/unsaid-x86_64-unknown-linux-gnu.gz"
-      sha256 "c87f37bd29cfbc2f5da07a885568aeb913181b99a14ba80f2329a209b93af732"
+      url "https://github.com/pzzaworks/unsaid/releases/download/v0.5.6/unsaid-x86_64-unknown-linux-gnu.gz"
+      sha256 "41da66bdcd0a468c6e4160f5064a5083bab2bdcbb5ad953512f4a5d0658767ed"
     end
   end
 
