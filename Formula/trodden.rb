@@ -7,19 +7,19 @@ class Trodden < Formula
     depends_on arch: :arm64
 
     on_arm do
-      url "https://github.com/pzzaworks/trodden/releases/download/v0.5.5/trodden-aarch64-apple-darwin.gz"
-      sha256 "87a609b05652f077b04421ae3fa707280e9db866156c1a4cca42768446041a06"
+      url "https://github.com/pzzaworks/trodden/releases/download/v0.5.6/trodden-aarch64-apple-darwin.gz"
+      sha256 "61ae26067161d92ce570ccb8f1950d888d6d09d74c21413f87069c42d2b55b22"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/pzzaworks/trodden/releases/download/v0.5.5/trodden-aarch64-unknown-linux-gnu.gz"
-      sha256 "c088131b94cc52e39f6fa7706da5a7a806a4b008c547d50356fd7f11f7a8c66b"
+      url "https://github.com/pzzaworks/trodden/releases/download/v0.5.6/trodden-aarch64-unknown-linux-gnu.gz"
+      sha256 "50e75343e0de4700c79da4ab1c69d7e0d7578a4e327d95d458f33a6dddd67bad"
     end
     on_intel do
-      url "https://github.com/pzzaworks/trodden/releases/download/v0.5.5/trodden-x86_64-unknown-linux-gnu.gz"
-      sha256 "0b2187dfd2d582d703b8ff35d5e01c731e56f3da6924814a4fe5e90a9b1d7558"
+      url "https://github.com/pzzaworks/trodden/releases/download/v0.5.6/trodden-x86_64-unknown-linux-gnu.gz"
+      sha256 "76ecb3d3e4c6cac8a3f15d29217cbeaa80d6bd5245dea00921092a83955f915a"
     end
   end
 
