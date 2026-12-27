@@ -27,6 +27,13 @@ class Unsaid < Formula
     bin.install Dir["unsaid-*"].first => "unsaid"
   end
 
+  def caveats
+    <<~EOS
+      Set it up for the coding agents on this machine, once:
+        unsaid init
+    EOS
+  end
+
   test do
     assert_match version.to_s, shell_output("#{bin}/unsaid --version")
   end

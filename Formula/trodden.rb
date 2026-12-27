@@ -27,6 +27,13 @@ class Trodden < Formula
     bin.install Dir["trodden-*"].first => "trodden"
   end
 
+  def caveats
+    <<~EOS
+      Set it up for the coding agents on this machine, once:
+        trodden init
+    EOS
+  end
+
   test do
     assert_match version.to_s, shell_output("#{bin}/trodden --version")
   end

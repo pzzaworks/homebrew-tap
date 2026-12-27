@@ -27,6 +27,13 @@ class Byheart < Formula
     bin.install Dir["byheart-*"].first => "byheart"
   end
 
+  def caveats
+    <<~EOS
+      Set it up for the coding agents on this machine, once:
+        byheart init
+    EOS
+  end
+
   test do
     assert_match version.to_s, shell_output("#{bin}/byheart --version")
   end

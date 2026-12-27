@@ -51,6 +51,13 @@ $(build x86_64-unknown-linux-gnu)
     bin.install Dir["$tool-*"].first => "$tool"
   end
 
+  def caveats
+    <<~EOS
+      Set it up for the coding agents on this machine, once:
+        $tool init
+    EOS
+  end
+
   test do
     assert_match version.to_s, shell_output("#{bin}/$tool --version")
   end
