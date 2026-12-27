@@ -7,19 +7,19 @@ class Byheart < Formula
     depends_on arch: :arm64
 
     on_arm do
-      url "https://github.com/pzzaworks/byheart/releases/download/v0.5.2/byheart-aarch64-apple-darwin.gz"
-      sha256 "8ced88572feaf2ef3f49fd9422237765aab96034b4bcc770742e20f6ad74536a"
+      url "https://github.com/pzzaworks/byheart/releases/download/v0.5.3/byheart-aarch64-apple-darwin.gz"
+      sha256 "6772b0361aa5028c98b42a15774609de5bc79844108f4355ac875d42b9239f41"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/pzzaworks/byheart/releases/download/v0.5.2/byheart-aarch64-unknown-linux-gnu.gz"
-      sha256 "b82c33dc84da19183dc65f716c2cc4562b46a785ab9114e4ac46f38ed976a252"
+      url "https://github.com/pzzaworks/byheart/releases/download/v0.5.3/byheart-aarch64-unknown-linux-gnu.gz"
+      sha256 "0393c70b33c52f6a383b447db1e4cf14ba03cb1656c8113ff5b3feda45f52c00"
     end
     on_intel do
-      url "https://github.com/pzzaworks/byheart/releases/download/v0.5.2/byheart-x86_64-unknown-linux-gnu.gz"
-      sha256 "f5cf509402b5323a62160ec1ea55af52f52c81c1ea60e53fe0040f065ba548b4"
+      url "https://github.com/pzzaworks/byheart/releases/download/v0.5.3/byheart-x86_64-unknown-linux-gnu.gz"
+      sha256 "e9548f0b49af81c73f78d7b85dd016ea53abf079e063643f1f55c837a757503b"
     end
   end
 
