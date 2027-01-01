@@ -1,6 +1,6 @@
 cask "pzzacode" do
-  version "0.3.39"
-  sha256 "40fb9da882b404cf7c7b4ef48f74a3cc501e4216df1954173eb301da4cff561d"
+  version "0.3.40"
+  sha256 "8734b49e24b1a021447b432a166a8ffc32e87b7a8a62ffc42a0089a804c9eb1a"
 
   url "https://github.com/pzzaworks/pzza-code/releases/download/v#{version}/PzzaCode_#{version}_aarch64.dmg"
   name "PzzaCode"
